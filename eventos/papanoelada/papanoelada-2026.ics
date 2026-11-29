@@ -5,32 +5,32 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:papanoelada-2026@www.quedadasyrutasbadajoz.es
-DTSTAMP:20261125T182241Z
-DTSTART:20261213T070000Z
+DTSTAMP:20261129T234952Z
+DTSTART:20261213T080000Z
 DTEND:20261213T153000Z
 SEQUENCE:1
 SUMMARY:Papanoelada 2026 motera · Quedadas y Rutas Badajoz
 LOCATION:Mesón Tremeño (C/ Cáñamo\, 1 · Ctra. de La Corte\, Badajoz)
-DESCRIPTION:Hora: Concentración de 8:00 a 9:00 · salida a las 9:15. Salid
- a: Mesón Tremeño (C/ Cáñamo\, 1 · Ctra. de La Corte\, Badajoz). Unos 
- 190 km por 15 pueblos: Alvarado\, Talavera la Real\, Valdelacalzada\, Pueb
- la de la Calzada\, Montijo\, Torremayor\, La Garrovilla\, Esparragalejo\, 
- Mérida (parada para desayunar y repostar a las 11:00)\, Calamonte\, Torre
- mejía\, Almendralejo\, Aceuchal\, Santa Marta y La Albuera\; llegada a Ba
- dajoz hacia las 14:30. A las 16:30\, desfile por las calles de Badajoz des
- de la explanada del Puente Real. Horario de cada pueblo y mapa: https://ww
- w.quedadasyrutasbadajoz.es/eventos/papanoelada/ruta-2026/ Disfraz obligato
- rio de Papá Noel o Mamá Noel (decora tu moto). Organiza Z Club Extremadu
- ra\; colabora Quedadas y Rutas Badajoz. Las horas son orientativas. Si llu
- eve\, se aplaza al domingo 20 de diciembre de 2026 con la misma organizaci
- ón.\nHora\, punto de salida y cambios por lluvia: https://www.quedadasyru
- tasbadajoz.es/eventos/papanoelada/
+DESCRIPTION:Hora: Salida a las 9:00 desde el Mesón Tremeño. Salida: Mesó
+ n Tremeño (C/ Cáñamo\, 1 · Ctra. de La Corte\, Badajoz). Unos 190 km p
+ or 15 pueblos: Alvarado\, Talavera la Real\, Valdelacalzada\, Puebla de la
+  Calzada\, Montijo\, Torremayor\, La Garrovilla\, Esparragalejo\, Mérida 
+ (parada para desayunar a las 11:30)\, Calamonte\, Torremejía\, Almendrale
+ jo\, Aceuchal\, Santa Marta y La Albuera\; regreso a Badajoz hacia las 15:
+ 30. A las 16:30\, desfile por las calles de Badajoz desde la explanada del
+  Puente Real hasta la Catedral. Horario de cada pueblo\, mapa y carteles: 
+ https://www.quedadasyrutasbadajoz.es/eventos/papanoelada/ruta-2026/ Disfra
+ z obligatorio de Papá Noel o Mamá Noel (decora tu moto). Organiza Z Club
+  Extremadura\; colabora Quedadas y Rutas Badajoz. Las horas son orientativ
+ as. Si llueve\, se aplaza al domingo 20 de diciembre de 2026 con la misma 
+ organización.\nHora\, punto de salida y cambios por lluvia: https://www.q
+ uedadasyrutasbadajoz.es/eventos/papanoelada/
 URL:https://www.quedadasyrutasbadajoz.es/eventos/papanoelada/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Papanoelada 2026: el domingo a las 08:00. Mira en la web si se 
+DESCRIPTION:Papanoelada 2026: el domingo a las 09:00. Mira en la web si se 
  aplaza por lluvia.
 TRIGGER:-PT36H
 END:VALARM
