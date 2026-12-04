@@ -6,7 +6,7 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:papanoelada-2026@www.quedadasyrutasbadajoz.es
 DTSTAMP:20261129T234952Z
-DTSTART:20261213T080000Z
+DTSTART:20261213T081500Z
 DTEND:20261213T153000Z
 SEQUENCE:1
 SUMMARY:Papanoelada 2026 motera · Quedadas y Rutas Badajoz
@@ -30,7 +30,7 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Papanoelada 2026: el domingo a las 09:00. Mira en la web si se 
+DESCRIPTION:Papanoelada 2026: el domingo a las 09:15. Mira en la web si se 
  aplaza por lluvia.
 TRIGGER:-PT36H
 END:VALARM
